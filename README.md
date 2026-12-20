@@ -61,7 +61,7 @@ An awesome list for collecting awesome lists related to AI.
 
 ---
 
-_Last audited: 2026-12-20 12:54 UTC_
+_Last audited: 2026-12-20 19:53 UTC_
 
 [x-image]: https://img.shields.io/badge/follow-ihuanluo-black?logo=x
 [pr-image]: https://img.shields.io/badge/PRs-welcome-brightgreen.svg
