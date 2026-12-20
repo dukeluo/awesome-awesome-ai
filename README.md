@@ -21,12 +21,11 @@ An awesome list for collecting awesome lists related to AI.
 | Resource | Description | Stars | Last Commit |
 |----------|-------------|-------|-------------|
 | [System Prompts & Models of AI Tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | A curated collection of system prompts, internal tool configurations, and model instructions of AI tools. | ![stars](https://img.shields.io/github/stars/x1xhlol/system-prompts-and-models-of-ai-tools?style=flat) | ![last commit](https://img.shields.io/github/last-commit/x1xhlol/system-prompts-and-models-of-ai-tools?style=flat) |
-| [Awesome DESIGN.md](https://github.com/voltagent/awesome-design-md) | A collection of DESIGN.md analyses of popular website design systems for coding agents to generate matching UI. | ![stars](https://img.shields.io/github/stars/voltagent/awesome-design-md?style=flat) | ![last commit](https://img.shields.io/github/last-commit/voltagent/awesome-design-md?style=flat) |
+| [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md analyses of popular website design systems for coding agents to generate matching UI. | ![stars](https://img.shields.io/github/stars/VoltAgent/awesome-design-md?style=flat) | ![last commit](https://img.shields.io/github/last-commit/VoltAgent/awesome-design-md?style=flat) |
 | [Awesome Cursor Rules](https://github.com/PatrickJS/awesome-cursorrules) | A curated collection of modern `.mdc` project rules for customizing the Cursor AI editor. | ![stars](https://img.shields.io/github/stars/PatrickJS/awesome-cursorrules?style=flat) | ![last commit](https://img.shields.io/github/last-commit/PatrickJS/awesome-cursorrules?style=flat) |
 | [Awesome AI-Powered Developer Tools](https://github.com/jamesmurdza/awesome-ai-devtools) | Curated list of AI-powered developer tools. | ![stars](https://img.shields.io/github/stars/jamesmurdza/awesome-ai-devtools?style=flat) | ![last commit](https://img.shields.io/github/last-commit/jamesmurdza/awesome-ai-devtools?style=flat) |
 | [Awesome Agent Evals](https://github.com/benchflow-ai/awesome-evals) | A curated collection of papers, articles, talks, tools, and benchmarks for building and evaluating AI agents. | ![stars](https://img.shields.io/github/stars/benchflow-ai/awesome-evals?style=flat) | ![last commit](https://img.shields.io/github/last-commit/benchflow-ai/awesome-evals?style=flat) |
 | [Awesome DeepSeek Agent](https://github.com/deepseek-ai/awesome-deepseek-agent) | A curated list of guides for integrating DeepSeek models into popular AI agent and coding-assistant tools. | ![stars](https://img.shields.io/github/stars/deepseek-ai/awesome-deepseek-agent?style=flat) | ![last commit](https://img.shields.io/github/last-commit/deepseek-ai/awesome-deepseek-agent?style=flat) |
-| [Awesome Vibe Coding](https://github.com/taskade/awesome-vibe-coding) | A guide to vibe coding with tools, frameworks, best practices, and resources for building software through natural language prompts. | ![stars](https://img.shields.io/github/stars/taskade/awesome-vibe-coding?style=flat) | ![last commit](https://img.shields.io/github/last-commit/taskade/awesome-vibe-coding?style=flat) |
 | [Awesome AI Coding Sandboxes](https://github.com/fhiltscher/awesome-ai-coding-sandboxes) | A curated list of sandboxing and isolation solutions for running AI coding agents' code, ranked by isolation strength, network egress control, and secrets handling. | ![stars](https://img.shields.io/github/stars/fhiltscher/awesome-ai-coding-sandboxes?style=flat) | ![last commit](https://img.shields.io/github/last-commit/fhiltscher/awesome-ai-coding-sandboxes?style=flat) |
 | [Awesome AI Agents](https://github.com/ianwieds/awesome-ai-agents) | A curated list of AI agent frameworks, coding agents, browser agents, tools, platforms, and research. | ![stars](https://img.shields.io/github/stars/ianwieds/awesome-ai-agents?style=flat) | ![last commit](https://img.shields.io/github/last-commit/ianwieds/awesome-ai-agents?style=flat) |
 
@@ -35,17 +34,14 @@ An awesome list for collecting awesome lists related to AI.
 | Resource | Description | Stars | Last Commit |
 |----------|-------------|-------|-------------|
 | [Awesome Generative AI](https://github.com/steven2358/awesome-generative-ai) | A curated list of modern Generative Artificial Intelligence projects and services. | ![stars](https://img.shields.io/github/stars/steven2358/awesome-generative-ai?style=flat) | ![last commit](https://img.shields.io/github/last-commit/steven2358/awesome-generative-ai?style=flat) |
+| [Awesome Open Source AI](https://github.com/tonyzedginidze/awesome-opensource-ai) | Curated list of notable open-source AI projects, models, tools, and infrastructure. | ![stars](https://img.shields.io/github/stars/tonyzedginidze/awesome-opensource-ai?style=flat) | ![last commit](https://img.shields.io/github/last-commit/tonyzedginidze/awesome-opensource-ai?style=flat) |
 | [Awesome AIGC Tutorials](https://github.com/luban-agi/Awesome-AIGC-Tutorials) | Curated tutorials and resources for Large Language Models, AI Painting, and more. | ![stars](https://img.shields.io/github/stars/luban-agi/Awesome-AIGC-Tutorials?style=flat) | ![last commit](https://img.shields.io/github/last-commit/luban-agi/Awesome-AIGC-Tutorials?style=flat) |
-| [Awesome Open Source AI](https://github.com/alvinreal/awesome-opensource-ai) | Curated list of notable open-source AI projects, models, tools, and infrastructure. | ![stars](https://img.shields.io/github/stars/alvinreal/awesome-opensource-ai?style=flat) | ![last commit](https://img.shields.io/github/last-commit/alvinreal/awesome-opensource-ai?style=flat) |
-| [Awesome-AI](https://github.com/runningcheese/Awesome-AI) | 你的《人工智能指南》，收集了有关 AI 的工具、平台和使用教程等。 | ![stars](https://img.shields.io/github/stars/runningcheese/Awesome-AI?style=flat) | ![last commit](https://img.shields.io/github/last-commit/runningcheese/Awesome-AI?style=flat) |
 
 ## LLMs & Platforms
 
 | Resource | Description | Stars | Last Commit |
 |----------|-------------|-------|-------------|
-| [Open LLMs](https://github.com/eugeneyan/open-llms) | A list of open LLMs available for commercial use. | ![stars](https://img.shields.io/github/stars/eugeneyan/open-llms?style=flat) | ![last commit](https://img.shields.io/github/last-commit/eugeneyan/open-llms?style=flat) |
 | [Awesome ChatGPT](https://github.com/humanloop/awesome-chatgpt) | Curated list of awesome tools, demos, docs for ChatGPT and GPT-3. | ![stars](https://img.shields.io/github/stars/humanloop/awesome-chatgpt?style=flat) | ![last commit](https://img.shields.io/github/last-commit/humanloop/awesome-chatgpt?style=flat) |
-| [Awesome GPT-3](https://github.com/elyase/awesome-gpt3) | A collection of demos and articles about the OpenAI GPT-3 API. | ![stars](https://img.shields.io/github/stars/elyase/awesome-gpt3?style=flat) | ![last commit](https://img.shields.io/github/last-commit/elyase/awesome-gpt3?style=flat) |
 
 ## Prompt Engineering
 
@@ -62,11 +58,10 @@ An awesome list for collecting awesome lists related to AI.
 |----------|-------------|-------|-------------|
 | [prompts.chat](https://github.com/f/prompts.chat) | An open-source library for sharing, discovering, and self-hosting prompts for modern AI chat models. | ![stars](https://img.shields.io/github/stars/f/prompts.chat?style=flat) | ![last commit](https://img.shields.io/github/last-commit/f/prompts.chat?style=flat) |
 | [Awesome Nano Banana Pro Prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) | Curated Nano Banana Pro prompts with multilingual examples and preview images. | ![stars](https://img.shields.io/github/stars/YouMind-OpenLab/awesome-nano-banana-pro-prompts?style=flat) | ![last commit](https://img.shields.io/github/last-commit/YouMind-OpenLab/awesome-nano-banana-pro-prompts?style=flat) |
-| [PromptBin](https://github.com/mattnigh/ChatGPT-Free-Prompt-List) | An open-source prompt library and manager for organizing reusable prompts for LLMs and agents. | ![stars](https://img.shields.io/github/stars/mattnigh/ChatGPT-Free-Prompt-List?style=flat) | ![last commit](https://img.shields.io/github/last-commit/mattnigh/ChatGPT-Free-Prompt-List?style=flat) |
 
 ---
 
-_Last audited: 2026-12-14 06:15 UTC_
+_Last audited: 2026-12-20 12:54 UTC_
 
 [x-image]: https://img.shields.io/badge/follow-ihuanluo-black?logo=x
 [pr-image]: https://img.shields.io/badge/PRs-welcome-brightgreen.svg
