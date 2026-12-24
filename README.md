@@ -36,6 +36,7 @@ An awesome list for collecting awesome lists related to AI.
 | [Awesome Generative AI](https://github.com/steven2358/awesome-generative-ai) | A curated list of modern Generative Artificial Intelligence projects and services. | ![stars](https://img.shields.io/github/stars/steven2358/awesome-generative-ai?style=flat) | ![last commit](https://img.shields.io/github/last-commit/steven2358/awesome-generative-ai?style=flat) |
 | [Awesome Open Source AI](https://github.com/tonyzedginidze/awesome-opensource-ai) | Curated list of notable open-source AI projects, models, tools, and infrastructure. | ![stars](https://img.shields.io/github/stars/tonyzedginidze/awesome-opensource-ai?style=flat) | ![last commit](https://img.shields.io/github/last-commit/tonyzedginidze/awesome-opensource-ai?style=flat) |
 | [Awesome AIGC Tutorials](https://github.com/luban-agi/Awesome-AIGC-Tutorials) | Curated tutorials and resources for Large Language Models, AI Painting, and more. | ![stars](https://img.shields.io/github/stars/luban-agi/Awesome-AIGC-Tutorials?style=flat) | ![last commit](https://img.shields.io/github/last-commit/luban-agi/Awesome-AIGC-Tutorials?style=flat) |
+| [TokenMost](https://github.com/KJAI123/tokenmost) | Source code of TokenMost (tokenmost.com), a directory tracking AI credit and discount offers across providers, each entry marked with its latest check date. | ![stars](https://img.shields.io/github/stars/KJAI123/tokenmost?style=flat) | ![last commit](https://img.shields.io/github/last-commit/KJAI123/tokenmost?style=flat) |
 
 ## LLMs & Platforms
 
